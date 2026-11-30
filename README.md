@@ -6,7 +6,7 @@ A responsive, frontend-based real-time monitoring and early-warning dashboard bu
 ## Key Features
 
 - **Live Events Dashboard:** Real-time simulated metric stream with KPI cards (Total Events, Events/Min, Active Anomalies, Critical Alerts) and an HTML5 `<canvas>` live telemetry line chart.
-- **Manual Event Entry (`+ New Entry`):** Add custom events (Source Node, Metric %, Message) directly into the live stream, charts, alerts, and incident feed.
+- **Manual Event Entry  Add custom events (Source Node, Metric %, Message) directly into the live stream, charts, alerts, and incident feed.
 - **Analytics & Donut Chart:** Live Average/Peak/Lowest load metrics, Normal Rate, Severity Donut Chart, and per-node event distribution bars.
 - **Anomaly Detection:** Real-time system health score, anomaly status indicator (`STABLE`, `WARNING`, `CRITICAL`), and recent spike log.
 - **Alerts & Sound Notifications:** Dismissible warning/critical alert banners, Alerts Center history, and Web Audio API sound alerts with a Mute/Unmute toggle.
